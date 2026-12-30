@@ -1,0 +1,116 @@
+{
+  "categories": [
+    {
+      "code": "cat-tshirts",
+      "name": "T-Shirts",
+      "description": "Everyday G-WEARS tees"
+    },
+    {
+      "code": "cat-hoodies",
+      "name": "Hoodies",
+      "description": "Heavyweight fleece layers"
+    },
+    {
+      "code": "cat-jackets",
+      "name": "Jackets",
+      "description": "Outerwear and jackets"
+    },
+    {
+      "code": "cat-trousers",
+      "name": "Trousers",
+      "description": "Relaxed-fit trousers"
+    }
+  ],
+  "products": [
+    {
+      "code": "p1",
+      "name": "Patan Heavyweight Boxy Tee",
+      "description": "A relaxed-fit heavyweight cotton tee.",
+      "category": "cat-tshirts",
+      "gender": "men",
+      "price": 2800,
+      "discountPrice": 2450,
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": ["Navy", "Cream"],
+      "stock": 25,
+      "featured": true,
+      "isNewArrival": false,
+      "images": ["/images/category1.jpg"]
+    },
+    {
+      "code": "p2",
+      "name": "Mustang Drop-Shoulder Hoodie",
+      "description": "A warm fleece hoodie with a relaxed shoulder.",
+      "category": "cat-hoodies",
+      "gender": "men",
+      "price": 5100,
+      "discountPrice": 4450,
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": ["Sand", "Black"],
+      "stock": 18,
+      "featured": true,
+      "isNewArrival": false,
+      "images": ["/images/hoodie.jpg"]
+    },
+    {
+      "code": "p3",
+      "name": "Jhamsikhel Wool Bomber Jacket",
+      "description": "A clean-cut bomber jacket for cool weather.",
+      "category": "cat-jackets",
+      "gender": "men",
+      "price": 6800,
+      "discountPrice": 6800,
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Ivory", "Black"],
+      "stock": 12,
+      "featured": true,
+      "isNewArrival": false,
+      "images": ["/images/jacket.jpg"]
+    },
+    {
+      "code": "p4",
+      "name": "Thamel Wide-Leg Cargo Trouser",
+      "description": "A relaxed utility trouser with a wide-leg fit.",
+      "category": "cat-trousers",
+      "gender": "men",
+      "price": 3400,
+      "discountPrice": 3400,
+      "sizes": ["M", "L", "XL", "XXL"],
+      "colors": ["Black", "Sand"],
+      "stock": 20,
+      "featured": false,
+      "isNewArrival": false,
+      "images": ["/images/trouser.jpg"]
+    },
+    {
+      "code": "p5",
+      "name": "Pokhara Relaxed Cream Tee",
+      "description": "A versatile relaxed-fit cotton tee.",
+      "category": "cat-tshirts",
+      "gender": "women",
+      "price": 1950,
+      "discountPrice": 1950,
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Cream", "Black"],
+      "stock": 30,
+      "featured": true,
+      "isNewArrival": true,
+      "images": ["/images/category1.jpg"]
+    },
+    {
+      "code": "p6",
+      "name": "Lalitpur Cropped Utility Jacket",
+      "description": "A cropped utility jacket with a modern silhouette.",
+      "category": "cat-jackets",
+      "gender": "women",
+      "price": 8450,
+      "discountPrice": 6600,
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Sand", "Black"],
+      "stock": 10,
+      "featured": false,
+      "isNewArrival": true,
+      "images": ["/images/utility.jpg"]
+    }
+  ]
+}
